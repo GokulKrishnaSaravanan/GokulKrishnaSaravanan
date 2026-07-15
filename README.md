@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Gokul 👋
 
-<!--
-**GokulKrishnaSaravanan/GokulKrishnaSaravanan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a high school student passionate about computer science, AI, and embedded systems. I enjoy building projects that combine software and hardware to solve real-world problems.
 
-Here are some ideas to get you started:
+# 💻 Skills
+- Java
+- Python
+- C++ (Arduino)
+- HTML & CSS
+- ESP32
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# 🚀 Featured Projects
+- 🌱 ESP32 Smart Plant Monitoring System
+- 🤖 AI Study Assistant
+- 💡  More projects coming soon
+- 🎮 Text-based RPG Game
